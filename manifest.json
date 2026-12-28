@@ -1,6 +1,6 @@
 {
-  "name": "PT Manager",
-  "short_name": "PT Manager",
+  "name": "Balza Calendar",
+  "short_name": "Balza Calendar",
   "description": "Gestione clienti, sessioni e guadagni per personal trainer",
   "start_url": "./index.html",
   "display": "standalone",
